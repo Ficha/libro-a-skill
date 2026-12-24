@@ -1,0 +1,18 @@
+# Libros y lo que sale de extraer_libro.py: no se suben a un repo público
+*.epub
+*.pdf
+*.mobi
+*.azw3
+capitulos/
+indice.tsv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Claves y archivos del sistema
+.env
+Thumbs.db
+desktop.ini
+.DS_Store
